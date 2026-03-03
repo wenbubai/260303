@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+logs/
+artifacts/
+tf-logs/
+miniconda3/
+autodl-tmp/
+autodl-pub/
+*.log
+*.pt
+*.pth
